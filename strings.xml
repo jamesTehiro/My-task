@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Tasks</string>
+
+    <string name="add_symbol">+</string>
+    <string name="add">add</string>
+    <string name="add_task">add_task</string>
+</resources>
